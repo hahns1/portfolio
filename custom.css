@@ -533,7 +533,7 @@ main > section { padding-block: 96px; }
 .about-layout > h2 { grid-column: 1 / -1; }
 .about-portrait {
   display: block;
-  width: min(100%, 18rem);
+  width: min(100%, 24rem);
   height: auto;
   border-radius: .85rem;
 }
